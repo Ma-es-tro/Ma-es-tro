@@ -20,8 +20,8 @@
 const mathew = {
   base: "Bydgoszcz, PL",
   school: "WSG",
-  doing: ["hackathons", "full-stack web", "Android (Kotlin)", "embedded (Arduino)"],
-  currently: "shipping hackathon projects end to end: idea → API → UI → cloud",
+  doing: ["Hackathons", "Websites", "Apps", "Embedded (Arduino)"],
+  currently: "shipping projects end to end: Idea → API → UI → Cloud",
 };
 ```
 
