@@ -38,7 +38,7 @@
     <text x="60" y="95" font-size="16" fill="#00ffa3" class="fade d1">$ whoami</text>
     <text x="60" y="160" font-size="56" font-weight="700" fill="url(#title)" class="fade d2">Hi, I'm Mathew</text>
     <text x="60" y="200" font-size="20" fill="#c9d1d9" class="fade d3">aka <tspan fill="#4cc9f0">Ma-es-tro</tspan> · student @ WSG</text>
-    <text x="60" y="250" font-size="16" fill="#8b949e" class="fade d4">&gt; hackathons · full-stack · mobile<tspan class="cursor" fill="#00ffa3"> █</tspan></text>
+    <text x="60" y="250" font-size="16" fill="#8b949e" class="fade d4">&gt; Python · Next.JS · Kotlin<tspan class="cursor" fill="#00ffa3"> █</tspan></text>
   </g>
 
   <!-- right: radar -->
