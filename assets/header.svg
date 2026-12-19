@@ -25,8 +25,6 @@
       .blip{animation:ping 4s linear infinite;transform-box:fill-box;transform-origin:center}
       @keyframes ping{0%,100%{opacity:.15}8%{opacity:1}40%{opacity:.35}}
       .lbl{fill:#8b949e;font-size:13px}
-      .rot{opacity:0;animation:rot 12s ease-in-out infinite}
-      @keyframes rot{0%{opacity:0;transform:translateY(10px)}3%,22%{opacity:1;transform:none}25%,100%{opacity:0;transform:translateY(-10px)}}
       .cursor{animation:blink 1s steps(1) infinite}
       @keyframes blink{50%{opacity:0}}
     </style>
@@ -40,12 +38,7 @@
     <text x="60" y="95" font-size="16" fill="#00ffa3" class="fade d1">$ whoami</text>
     <text x="60" y="160" font-size="56" font-weight="700" fill="url(#title)" class="fade d2">Hi, I'm Mathew</text>
     <text x="60" y="200" font-size="20" fill="#c9d1d9" class="fade d3">aka <tspan fill="#4cc9f0">Ma-es-tro</tspan> · student @ WSG</text>
-    <g class="fade d4" font-size="16">
-      <text x="60" y="250" class="rot" style="animation-delay:0s"><tspan fill="#00ffa3">&gt; </tspan><tspan fill="#c9d1d9">Student @ WSG</tspan><tspan class="cursor" fill="#00ffa3"> █</tspan></text>
-      <text x="60" y="250" class="rot" style="animation-delay:3s"><tspan fill="#00ffa3">&gt; </tspan><tspan fill="#c9d1d9">Hackathon Veteran</tspan><tspan class="cursor" fill="#00ffa3"> █</tspan></text>
-      <text x="60" y="250" class="rot" style="animation-delay:6s"><tspan fill="#00ffa3">&gt; </tspan><tspan fill="#c9d1d9">Full-Stack Developer</tspan><tspan class="cursor" fill="#00ffa3"> █</tspan></text>
-      <text x="60" y="250" class="rot" style="animation-delay:9s"><tspan fill="#00ffa3">&gt; </tspan><tspan fill="#c9d1d9">Computer Engineer</tspan><tspan class="cursor" fill="#00ffa3"> █</tspan></text>
-    </g>
+    <text x="60" y="250" font-size="16" fill="#8b949e" class="fade d4">&gt; hackathons · full-stack · mobile<tspan class="cursor" fill="#00ffa3"> █</tspan></text>
   </g>
 
   <!-- right: radar -->

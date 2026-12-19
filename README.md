@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/Ma-es-tro">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=00FFA3&center=true&vCenter=true&width=640&lines=Building+things+at+hackathons+%F0%9F%9B%A0%EF%B8%8F;Student+%40+WSG;React+%2B+Node+%2B+MongoDB+%2B+Docker;Kotlin+apps+%26+Arduino+tinkering" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=00FFA3&center=true&vCenter=true&width=640&lines=Student+%40+WSG;Hackathon+Veteran;Full-Stack+Developer;Computer+Engineer" alt="Typing intro"/>
   </a>
 </p>
 
